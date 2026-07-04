@@ -20,7 +20,8 @@ SECTION_KEYWORDS = {
 # Generic words that survive stopword filtering but aren't useful concepts
 EXTRA_STOPWORDS = {
     "issue", "issues", "implication", "implications", "impact", "impacts",
-    "technology", "type", "part", "analysis", "example", "examples",
+    "technology", "type", "part", "analysis", "example", "examples", "potential", "one", "two",
+    "arxiv",
 }
 
 def strip_citations(text: str) -> str:
@@ -35,7 +36,7 @@ def strip_citations(text: str) -> str:
     text = re.sub(r"\([^()]*\d{4}[^()]*\)", "", text)
     # Remove stray "et al." and "n.d." outside parentheses too
     text = re.sub(r"\bet al\.?\b", "", text)
-    text = re.sub(r"\bn\.d\.\b", "", text)
+    text = re.sub(r"n\.d\.", "", text)
     return text
 
 def split_into_sections(text: str) -> dict:

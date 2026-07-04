@@ -2,6 +2,7 @@
 #concept_extraction.py
 import spacy
 from collections import Counter
+import re
 
 # Load once at module level so the model isn't reloaded on every call
 nlp = spacy.load("en_core_web_sm")
@@ -22,6 +23,20 @@ EXTRA_STOPWORDS = {
     "technology", "type", "part", "analysis", "example", "examples",
 }
 
+def strip_citations(text: str) -> str:
+    """
+    Input: cleaned text
+    Output: text with in-text citations removed
+    Removes common APA-style citation patterns like (Author, 2026),
+    (Author et al., 2026), (Author, Author, & Author, 2026), and n.d.
+    so they don't get picked up as false 'concepts'.
+    """
+    # Remove parenthetical citations: (Smith, 2026), (Smith et al., 2026), etc.
+    text = re.sub(r"\([^()]*\d{4}[^()]*\)", "", text)
+    # Remove stray "et al." and "n.d." outside parentheses too
+    text = re.sub(r"\bet al\.?\b", "", text)
+    text = re.sub(r"\bn\.d\.\b", "", text)
+    return text
 
 def split_into_sections(text: str) -> dict:
     """
@@ -100,6 +115,7 @@ def extract_all_concepts(cleaned_text: str) -> dict:
         }
     This is the main entry point used by main.py.
     """
+    cleaned_text = strip_citations(cleaned_text)
     sections = split_into_sections(cleaned_text)
     results = {}
     for section_name, section_text in sections.items():

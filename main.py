@@ -14,6 +14,5 @@ def run_pipeline(pdf_path):
 
 
 if __name__ == "__main__":
-
-    text = extract_pdf("paper.pdf")
+    text = run_pipeline("input/paper.pdf")
     print(text[:500])

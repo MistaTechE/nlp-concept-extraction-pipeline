@@ -67,10 +67,12 @@ def extract_concepts(section_text: str, top_n: int = 8) -> list:
     candidates = []
 
     # Named entities (e.g., organizations, laws, product names if present)
+    USEFUL_ENT_TYPES = {"ORG", "LAW", "GPE", "NORP", "PRODUCT", "EVENT"}
     for ent in doc.ents:
-        cleaned = ent.text.strip().lower()
-        if len(cleaned) > 2:
-            candidates.append(cleaned)
+        if ent.label_ in USEFUL_ENT_TYPES:
+            cleaned = ent.text.strip().lower()
+            if len(cleaned) > 2:
+                candidates.append(cleaned)
 
     # Noun chunks (e.g., "student data privacy", "ai chatbots")
     for chunk in doc.noun_chunks:

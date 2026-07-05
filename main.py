@@ -3,8 +3,10 @@ from NLP.extraction import extract_pdf
 from NLP.text_cleaning import clean_text
 from NLP.concept_extraction import extract_all_concepts
 from NLP.save_results import save_results
-from ML_Layer.clustering import build_concept_relationships
-from ML_Layer.analysis import tfidf_scores
+from ML_Layer.concept_relationships import build_concept_relationships
+from ML_Layer.tfidf import tfidf_scores
+from ML_Layer.kmeans_clustering import cluster_concepts
+from ML_Layer.dimensionality_reduction import reduce_concepts_to_2d
 
 def run_pipeline(pdf_path):
     # Step 1: extract text
@@ -30,6 +32,18 @@ def run_pipeline(pdf_path):
 
     # Step 8: save TF-IDF scores
     save_results(tfidf, "output/tfidf_scores.json")
+
+    # Step 9: cluster concepts with KMeans
+    clusters = cluster_concepts(cleaned_text, concepts)
+
+    # Step 10: save concept clusters
+    save_results(clusters, "output/concept_clusters.json")
+
+    # Step 10: reduce concepts to 2D coordinates
+    coords_2d = reduce_concepts_to_2d(cleaned_text, concepts)
+
+    # Step 11: save concept coordinates
+    save_results(coords_2d, "output/concept_coordinates.json")
 
     return concepts, relationships
 

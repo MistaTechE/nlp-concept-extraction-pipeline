@@ -47,6 +47,11 @@ def split_into_sections(text: str) -> dict:
     section's keywords, in order. Each section runs until the next
     detected section begins.
     """
+    # Cut off references/bibliography before splitting into sections
+    ref_idx = text.find("references")
+    if ref_idx != -1:
+        text = text[:ref_idx]
+
     # Find the earliest matching index for each section
     markers = []
     for section, keywords in SECTION_KEYWORDS.items():

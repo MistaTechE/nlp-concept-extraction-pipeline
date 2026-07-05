@@ -104,10 +104,6 @@
   "recommendation": [
     [
       "chatbots",
-      6
-    ],
-    [
-      "k-12",
       5
     ],
     [
@@ -115,24 +111,28 @@
       5
     ],
     [
-      "schools",
-      5
+      "k-12",
+      3
+    ],
+    [
+      "tools",
+      3
     ],
     [
       "education",
-      4
+      2
     ],
     [
-      "use",
-      4
+      "support",
+      2
     ],
     [
-      "unesco",
-      3
+      "teachers",
+      2
     ],
     [
-      "teaching",
-      3
+      "the ability",
+      2
     ]
   ]
 }

@@ -2,137 +2,137 @@
   "safety": [
     [
       "ai",
-      0.464
+      0.458
     ],
     [
       "sexual",
-      0.314
+      0.309
     ],
     [
       "harm",
-      0.2
+      0.198
     ],
     [
       "chatbots",
-      0.167
-    ],
-    [
-      "used",
       0.165
     ],
     [
+      "used",
+      0.163
+    ],
+    [
       "activities",
-      0.157
+      0.155
     ],
     [
       "potential",
-      0.136
+      0.135
     ],
     [
       "students",
-      0.136
+      0.135
     ]
   ],
   "legal": [
     [
       "ferpa",
-      0.255
-    ],
-    [
-      "ai",
-      0.253
-    ],
-    [
-      "student",
-      0.24
+      0.298
     ],
     [
       "lawsuits",
-      0.212
+      0.248
     ],
     [
       "legal",
-      0.212
+      0.248
+    ],
+    [
+      "ai",
+      0.233
+    ],
+    [
+      "student",
+      0.222
+    ],
+    [
+      "data",
+      0.198
     ],
     [
       "educational",
-      0.197
+      0.181
     ],
     [
       "potential",
-      0.197
-    ],
-    [
-      "institution",
-      0.172
+      0.181
     ]
   ],
   "ethical": [
     [
       "ai",
-      0.406
+      0.398
     ],
     [
       "student",
-      0.191
-    ],
-    [
-      "ethical",
-      0.189
-    ],
-    [
-      "students",
       0.187
     ],
     [
+      "ethical",
+      0.185
+    ],
+    [
+      "students",
+      0.184
+    ],
+    [
       "chatbots",
-      0.153
+      0.15
     ],
     [
       "autonomy",
-      0.141
+      0.139
+    ],
+    [
+      "children",
+      0.139
     ],
     [
       "emotional",
-      0.141
-    ],
-    [
-      "manipulation",
-      0.141
+      0.139
     ]
   ],
   "recommendation": [
     [
-      "https",
-      0.388
-    ],
-    [
       "ai",
-      0.337
-    ],
-    [
-      "june",
-      0.334
-    ],
-    [
-      "retrieved",
-      0.323
-    ],
-    [
-      "2026",
-      0.306
-    ],
-    [
-      "org",
-      0.28
-    ],
-    [
-      "www",
-      0.183
+      0.362
     ],
     [
       "student",
-      0.131
+      0.27
+    ],
+    [
+      "provide",
+      0.231
+    ],
+    [
+      "chatbots",
+      0.172
+    ],
+    [
+      "educational",
+      0.161
+    ],
+    [
+      "learning",
+      0.161
+    ],
+    [
+      "magicschool",
+      0.154
+    ],
+    [
+      "time",
+      0.154
     ]
   ]
 }

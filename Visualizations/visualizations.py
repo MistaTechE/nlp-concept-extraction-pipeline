@@ -6,7 +6,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import networkx as nx
 from wordcloud import WordCloud
-import numpy as np
 
 def visualizations():
     """

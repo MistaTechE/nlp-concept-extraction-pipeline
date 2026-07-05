@@ -48,7 +48,6 @@ def run_pipeline(pdf_path):
 
     return concepts, relationships
 
-
 if __name__ == "__main__":
     text, relationships = run_pipeline("input/paper.pdf")
 

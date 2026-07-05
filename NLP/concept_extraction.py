@@ -118,7 +118,7 @@ def extract_all_concepts(cleaned_text: str) -> dict:
     """
     cleaned_text = strip_citations(cleaned_text)
     sections = split_into_sections(cleaned_text)
-    results = {}
+    concepts = {}
     for section_name, section_text in sections.items():
-        results[section_name] = extract_concepts(section_text)
-    return results
+        concepts[section_name] = extract_concepts(section_text)
+    return concepts, sections

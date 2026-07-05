@@ -10,8 +10,8 @@
     "similarity": 0.437
   },
   {
-    "source": "the educational institution",
-    "target": "k-12",
+    "source": "k-12",
+    "target": "the educational institution",
     "similarity": 0.373
   },
   {
@@ -20,18 +20,18 @@
     "similarity": 0.367
   },
   {
-    "source": "student data",
-    "target": "children",
+    "source": "boundaries",
+    "target": "education",
     "similarity": 0.327
   },
   {
-    "source": "education",
-    "target": "boundaries",
+    "source": "children",
+    "target": "student data",
     "similarity": 0.327
   },
   {
-    "source": "tutors",
-    "target": "unesco",
+    "source": "unesco",
+    "target": "tutors",
     "similarity": 0.301
   },
   {
@@ -40,13 +40,13 @@
     "similarity": 0.295
   },
   {
-    "source": "the educational institution",
-    "target": "appropriate guardrails",
+    "source": "boundaries",
+    "target": "tutors",
     "similarity": 0.287
   },
   {
-    "source": "tutors",
-    "target": "boundaries",
+    "source": "the educational institution",
+    "target": "appropriate guardrails",
     "similarity": 0.287
   }
 ]

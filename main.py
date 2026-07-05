@@ -7,6 +7,7 @@ from ML_Layer.concept_relationships import build_concept_relationships
 from ML_Layer.tfidf import tfidf_scores
 from ML_Layer.kmeans_clustering import cluster_concepts
 from ML_Layer.dimensionality_reduction import reduce_concepts_to_2d
+from Visualizations.visualizations import visualizations
 
 def run_pipeline(pdf_path):
     # Step 1: extract text
@@ -56,6 +57,4 @@ if __name__ == "__main__":
         for concept, freq in concepts:
             print(f"  {concept} ({freq})")
 
-
-    print(relationships)
-    #print(text)
+    visualizations()

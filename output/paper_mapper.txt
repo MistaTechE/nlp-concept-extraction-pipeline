@@ -1,1 +1,0 @@
-#all output from model will be in this folder

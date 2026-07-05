@@ -1,67 +1,7 @@
 [
   {
-    "concept": "education",
-    "cluster": 3
-  },
-  {
-    "concept": "the educational institution",
-    "cluster": 1
-  },
-  {
-    "concept": "student data",
-    "cluster": 0
-  },
-  {
     "concept": "unesco",
-    "cluster": 0
-  },
-  {
-    "concept": "boundaries",
     "cluster": 3
-  },
-  {
-    "concept": "chatbots",
-    "cluster": 0
-  },
-  {
-    "concept": "appropriate guardrails",
-    "cluster": 1
-  },
-  {
-    "concept": "teachers",
-    "cluster": 1
-  },
-  {
-    "concept": "tutors",
-    "cluster": 0
-  },
-  {
-    "concept": "ai use",
-    "cluster": 0
-  },
-  {
-    "concept": "parents",
-    "cluster": 1
-  },
-  {
-    "concept": "ferpa",
-    "cluster": 1
-  },
-  {
-    "concept": "self-harm",
-    "cluster": 0
-  },
-  {
-    "concept": "schools",
-    "cluster": 1
-  },
-  {
-    "concept": "k-12",
-    "cluster": 0
-  },
-  {
-    "concept": "legal",
-    "cluster": 0
   },
   {
     "concept": "ethical",
@@ -72,31 +12,91 @@
     "cluster": 1
   },
   {
-    "concept": "tools",
-    "cluster": 2
-  },
-  {
-    "concept": "the safety",
-    "cluster": 1
-  },
-  {
-    "concept": "children",
+    "concept": "schools",
     "cluster": 0
   },
   {
-    "concept": "support",
+    "concept": "children",
     "cluster": 1
+  },
+  {
+    "concept": "support",
+    "cluster": 0
+  },
+  {
+    "concept": "self-harm",
+    "cluster": 2
+  },
+  {
+    "concept": "chatbots",
+    "cluster": 0
+  },
+  {
+    "concept": "the educational institution",
+    "cluster": 0
+  },
+  {
+    "concept": "ai use",
+    "cluster": 0
+  },
+  {
+    "concept": "student data",
+    "cluster": 0
+  },
+  {
+    "concept": "education",
+    "cluster": 1
+  },
+  {
+    "concept": "students",
+    "cluster": 3
   },
   {
     "concept": "the ability",
     "cluster": 1
   },
   {
-    "concept": "students",
+    "concept": "lawsuits",
+    "cluster": 1
+  },
+  {
+    "concept": "legal",
     "cluster": 0
   },
   {
-    "concept": "lawsuits",
+    "concept": "the safety",
     "cluster": 1
+  },
+  {
+    "concept": "tools",
+    "cluster": 2
+  },
+  {
+    "concept": "appropriate guardrails",
+    "cluster": 3
+  },
+  {
+    "concept": "teachers",
+    "cluster": 3
+  },
+  {
+    "concept": "boundaries",
+    "cluster": 2
+  },
+  {
+    "concept": "ferpa",
+    "cluster": 1
+  },
+  {
+    "concept": "tutors",
+    "cluster": 3
+  },
+  {
+    "concept": "parents",
+    "cluster": 0
+  },
+  {
+    "concept": "k-12",
+    "cluster": 0
   }
 ]

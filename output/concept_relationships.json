@@ -1,0 +1,52 @@
+[
+  {
+    "source": "use",
+    "target": "ai use",
+    "similarity": 0.743
+  },
+  {
+    "source": "the educational institution",
+    "target": "the safety",
+    "similarity": 0.437
+  },
+  {
+    "source": "the educational institution",
+    "target": "k-12",
+    "similarity": 0.373
+  },
+  {
+    "source": "use",
+    "target": "appropriate guardrails",
+    "similarity": 0.367
+  },
+  {
+    "source": "student data",
+    "target": "children",
+    "similarity": 0.327
+  },
+  {
+    "source": "education",
+    "target": "boundaries",
+    "similarity": 0.327
+  },
+  {
+    "source": "tutors",
+    "target": "unesco",
+    "similarity": 0.301
+  },
+  {
+    "source": "appropriate guardrails",
+    "target": "ai use",
+    "similarity": 0.295
+  },
+  {
+    "source": "the educational institution",
+    "target": "appropriate guardrails",
+    "similarity": 0.287
+  },
+  {
+    "source": "tutors",
+    "target": "boundaries",
+    "similarity": 0.287
+  }
+]

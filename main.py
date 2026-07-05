@@ -3,6 +3,7 @@ from NLP.extraction import extract_pdf
 from NLP.text_cleaning import clean_text
 from NLP.concept_extraction import extract_all_concepts
 from NLP.save_results import save_results
+from ML_Layer.clustering import build_concept_relationships
 
 def run_pipeline(pdf_path):
     # Step 1: extract text
@@ -17,15 +18,23 @@ def run_pipeline(pdf_path):
     # Step 4: save results
     save_results(concepts)
 
-    return concepts
+    # Step 5: find relationships between concepts
+    relationships = build_concept_relationships(cleaned_text, concepts)
+
+    # Step 6: save relationships results
+    save_results(relationships, "output/concept_relationships.json")
+
+    return concepts, relationships
 
 
 if __name__ == "__main__":
-    text = run_pipeline("input/paper.pdf")
+    text, relationships = run_pipeline("input/paper.pdf")
 
     for section, concepts in text.items():
         print(f"\n{section.upper()}:")
         for concept, freq in concepts:
             print(f"  {concept} ({freq})")
 
+
+    print(relationships)
     #print(text)

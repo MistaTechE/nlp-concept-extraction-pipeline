@@ -1,23 +1,8 @@
 [
   {
-    "concept": "tools",
-    "x": 0.017,
-    "y": -0.035
-  },
-  {
-    "concept": "chatbots",
-    "x": 0.029,
-    "y": 0.01
-  },
-  {
-    "concept": "teachers",
-    "x": -0.017,
-    "y": -0.014
-  },
-  {
-    "concept": "ai use",
-    "x": 0.002,
-    "y": -0.006
+    "concept": "ferpa",
+    "x": -0.029,
+    "y": 0.008
   },
   {
     "concept": "support",
@@ -25,14 +10,49 @@
     "y": -0.02
   },
   {
+    "concept": "legal",
+    "x": 0.019,
+    "y": 0.007
+  },
+  {
+    "concept": "student data",
+    "x": -0.004,
+    "y": 0.014
+  },
+  {
+    "concept": "self-harm",
+    "x": -0.004,
+    "y": -0.001
+  },
+  {
     "concept": "schools",
     "x": 0.027,
     "y": 0.015
   },
   {
-    "concept": "lawsuits",
-    "x": -0.003,
-    "y": 0.017
+    "concept": "tutors",
+    "x": -0.042,
+    "y": 0.036
+  },
+  {
+    "concept": "the ability",
+    "x": 0.012,
+    "y": 0.009
+  },
+  {
+    "concept": "unesco",
+    "x": -0.039,
+    "y": 0.02
+  },
+  {
+    "concept": "ai use",
+    "x": 0.002,
+    "y": -0.006
+  },
+  {
+    "concept": "students",
+    "x": -0.008,
+    "y": -0.043
   },
   {
     "concept": "the safety",
@@ -45,9 +65,19 @@
     "y": -0.059
   },
   {
-    "concept": "unesco",
-    "x": -0.039,
-    "y": 0.02
+    "concept": "manipulation",
+    "x": -0.008,
+    "y": -0.046
+  },
+  {
+    "concept": "chatbots",
+    "x": 0.029,
+    "y": 0.01
+  },
+  {
+    "concept": "appropriate guardrails",
+    "x": -0.002,
+    "y": 0.013
   },
   {
     "concept": "k-12",
@@ -60,19 +90,14 @@
     "y": 0.011
   },
   {
-    "concept": "the educational institution",
-    "x": 0.018,
-    "y": 0.006
+    "concept": "children",
+    "x": 0.014,
+    "y": 0.036
   },
   {
-    "concept": "appropriate guardrails",
-    "x": -0.002,
-    "y": 0.013
-  },
-  {
-    "concept": "legal",
-    "x": 0.019,
-    "y": 0.007
+    "concept": "teachers",
+    "x": -0.017,
+    "y": -0.014
   },
   {
     "concept": "parents",
@@ -80,48 +105,23 @@
     "y": -0.008
   },
   {
-    "concept": "children",
-    "x": 0.014,
-    "y": 0.036
+    "concept": "lawsuits",
+    "x": -0.003,
+    "y": 0.017
   },
   {
-    "concept": "tutors",
-    "x": -0.042,
-    "y": 0.036
+    "concept": "tools",
+    "x": 0.017,
+    "y": -0.035
   },
   {
-    "concept": "students",
-    "x": -0.008,
-    "y": -0.043
-  },
-  {
-    "concept": "student data",
-    "x": -0.004,
-    "y": 0.014
-  },
-  {
-    "concept": "manipulation",
-    "x": -0.008,
-    "y": -0.046
+    "concept": "the educational institution",
+    "x": 0.018,
+    "y": 0.006
   },
   {
     "concept": "education",
     "x": -0.041,
     "y": 0.006
-  },
-  {
-    "concept": "the ability",
-    "x": 0.012,
-    "y": 0.009
-  },
-  {
-    "concept": "self-harm",
-    "x": -0.004,
-    "y": -0.001
-  },
-  {
-    "concept": "ferpa",
-    "x": -0.029,
-    "y": 0.008
   }
 ]

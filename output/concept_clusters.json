@@ -1,82 +1,54 @@
 [
   {
-    "concept": "tools",
-    "cluster": 2
-  },
-  {
-    "concept": "chatbots",
-    "cluster": 1
-  },
-  {
-    "concept": "teachers",
-    "cluster": 2
-  },
-  {
-    "concept": "ai use",
-    "cluster": 2
-  },
-  {
-    "concept": "support",
-    "cluster": 2
-  },
-  {
-    "concept": "schools",
-    "cluster": 1
-  },
-  {
-    "concept": "lawsuits",
-    "cluster": 2
-  },
-  {
-    "concept": "the safety",
-    "cluster": 2
-  },
-  {
-    "concept": "ethical",
+    "concept": "ferpa",
     "cluster": 3
   },
   {
-    "concept": "unesco",
-    "cluster": 0
-  },
-  {
-    "concept": "k-12",
+    "concept": "support",
     "cluster": 1
-  },
-  {
-    "concept": "boundaries",
-    "cluster": 1
-  },
-  {
-    "concept": "the educational institution",
-    "cluster": 2
-  },
-  {
-    "concept": "appropriate guardrails",
-    "cluster": 2
   },
   {
     "concept": "legal",
-    "cluster": 2
-  },
-  {
-    "concept": "parents",
-    "cluster": 2
-  },
-  {
-    "concept": "children",
-    "cluster": 2
-  },
-  {
-    "concept": "tutors",
-    "cluster": 0
-  },
-  {
-    "concept": "students",
     "cluster": 3
   },
   {
     "concept": "student data",
+    "cluster": 3
+  },
+  {
+    "concept": "self-harm",
+    "cluster": 3
+  },
+  {
+    "concept": "schools",
+    "cluster": 3
+  },
+  {
+    "concept": "tutors",
+    "cluster": 2
+  },
+  {
+    "concept": "the ability",
+    "cluster": 3
+  },
+  {
+    "concept": "unesco",
+    "cluster": 3
+  },
+  {
+    "concept": "ai use",
+    "cluster": 3
+  },
+  {
+    "concept": "students",
+    "cluster": 1
+  },
+  {
+    "concept": "the safety",
+    "cluster": 3
+  },
+  {
+    "concept": "ethical",
     "cluster": 2
   },
   {
@@ -84,19 +56,47 @@
     "cluster": 3
   },
   {
-    "concept": "education",
-    "cluster": 2
-  },
-  {
-    "concept": "the ability",
-    "cluster": 2
-  },
-  {
-    "concept": "self-harm",
+    "concept": "chatbots",
     "cluster": 1
   },
   {
-    "concept": "ferpa",
+    "concept": "appropriate guardrails",
+    "cluster": 3
+  },
+  {
+    "concept": "k-12",
+    "cluster": 1
+  },
+  {
+    "concept": "boundaries",
+    "cluster": 2
+  },
+  {
+    "concept": "children",
+    "cluster": 3
+  },
+  {
+    "concept": "teachers",
+    "cluster": 3
+  },
+  {
+    "concept": "parents",
+    "cluster": 3
+  },
+  {
+    "concept": "lawsuits",
+    "cluster": 0
+  },
+  {
+    "concept": "tools",
+    "cluster": 3
+  },
+  {
+    "concept": "the educational institution",
+    "cluster": 3
+  },
+  {
+    "concept": "education",
     "cluster": 2
   }
 ]

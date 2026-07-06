@@ -90,9 +90,18 @@ def wordclouds_by_section(input_path="output/paper_mapper.json", output_path="ou
         ax.imshow(wc, interpolation="bilinear")
         ax.set_title(section.upper())
         ax.axis("off")
+        # Add a border around each subplot to visually separate them
+        for spine in ax.spines.values():
+            spine.set_visible(True)
+            spine.set_edgecolor("black")
+            spine.set_linewidth(2)
+        ax.set_xticks([])
+        ax.set_yticks([])
+
+    plt.subplots_adjust(wspace=0.15)
 
     plt.tight_layout()
-    plt.savefig(output_path)
+    plt.savefig(output_path, bbox_inches="tight")
     plt.close()
 
 

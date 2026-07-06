@@ -1,7 +1,7 @@
 [
   {
-    "source": "the ability",
-    "target": "the educational institution",
+    "source": "the educational institution",
+    "target": "the ability",
     "similarity": 0.572
   },
   {
@@ -15,18 +15,18 @@
     "similarity": 0.458
   },
   {
-    "source": "the safety",
-    "target": "the educational institution",
+    "source": "the educational institution",
+    "target": "the safety",
     "similarity": 0.437
   },
   {
-    "source": "the ability",
-    "target": "support",
+    "source": "support",
+    "target": "the ability",
     "similarity": 0.384
   },
   {
-    "source": "children",
-    "target": "the ability",
+    "source": "the ability",
+    "target": "children",
     "similarity": 0.381
   },
   {
@@ -45,8 +45,8 @@
     "similarity": 0.332
   },
   {
-    "source": "children",
-    "target": "student data",
+    "source": "student data",
+    "target": "children",
     "similarity": 0.327
   }
 ]

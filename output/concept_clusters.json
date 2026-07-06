@@ -1,82 +1,86 @@
 [
   {
+    "concept": "ferpa",
+    "cluster": 3
+  },
+  {
+    "concept": "students",
+    "cluster": 2
+  },
+  {
+    "concept": "the educational institution",
+    "cluster": 3
+  },
+  {
     "concept": "teachers",
-    "cluster": 2
+    "cluster": 1
   },
   {
-    "concept": "chatbots",
-    "cluster": 2
+    "concept": "parents",
+    "cluster": 1
   },
   {
-    "concept": "children",
+    "concept": "support",
     "cluster": 2
   },
   {
     "concept": "lawsuits",
-    "cluster": 0
-  },
-  {
-    "concept": "the ability",
     "cluster": 3
   },
   {
-    "concept": "boundaries",
+    "concept": "manipulation",
+    "cluster": 3
+  },
+  {
+    "concept": "the ability",
+    "cluster": 2
+  },
+  {
+    "concept": "tutors",
+    "cluster": 0
+  },
+  {
+    "concept": "appropriate guardrails",
     "cluster": 1
   },
   {
-    "concept": "ferpa",
+    "concept": "student data",
+    "cluster": 1
+  },
+  {
+    "concept": "education",
+    "cluster": 0
+  },
+  {
+    "concept": "schools",
+    "cluster": 2
+  },
+  {
+    "concept": "ai use",
+    "cluster": 1
+  },
+  {
+    "concept": "the safety",
+    "cluster": 3
+  },
+  {
+    "concept": "self-harm",
+    "cluster": 2
+  },
+  {
+    "concept": "children",
     "cluster": 1
   },
   {
     "concept": "legal",
-    "cluster": 2
-  },
-  {
-    "concept": "schools",
-    "cluster": 0
-  },
-  {
-    "concept": "ai use",
-    "cluster": 2
-  },
-  {
-    "concept": "unesco",
-    "cluster": 3
-  },
-  {
-    "concept": "the safety",
-    "cluster": 0
-  },
-  {
-    "concept": "student data",
-    "cluster": 2
-  },
-  {
-    "concept": "manipulation",
-    "cluster": 0
-  },
-  {
-    "concept": "the educational institution",
-    "cluster": 2
+    "cluster": 1
   },
   {
     "concept": "tools",
-    "cluster": 0
-  },
-  {
-    "concept": "support",
-    "cluster": 0
-  },
-  {
-    "concept": "tutors",
-    "cluster": 3
-  },
-  {
-    "concept": "parents",
     "cluster": 2
   },
   {
-    "concept": "appropriate guardrails",
+    "concept": "chatbots",
     "cluster": 2
   },
   {
@@ -85,18 +89,14 @@
   },
   {
     "concept": "ethical",
-    "cluster": 0
-  },
-  {
-    "concept": "students",
-    "cluster": 3
-  },
-  {
-    "concept": "education",
     "cluster": 1
   },
   {
-    "concept": "self-harm",
+    "concept": "unesco",
+    "cluster": 3
+  },
+  {
+    "concept": "boundaries",
     "cluster": 0
   }
 ]

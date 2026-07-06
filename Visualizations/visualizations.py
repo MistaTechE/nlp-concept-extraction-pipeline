@@ -119,7 +119,8 @@ def network_graph_relationships(input_path="output/concept_relationships.json", 
     for rel in relationships:
         G.add_edge(rel["source"], rel["target"], weight=rel["similarity"])
 
-    pos = nx.spring_layout(G, seed=42)
+    pos = nx.kamada_kawai_layout(G)
+    #pos = nx.spring_layout(G, seed=42)
     weights = [G[u][v]["weight"] * 5 for u, v in G.edges()]
 
     plt.figure(figsize=(10, 8))

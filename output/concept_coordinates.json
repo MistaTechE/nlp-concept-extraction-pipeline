@@ -1,18 +1,33 @@
 [
   {
+    "concept": "ferpa",
+    "x": -0.029,
+    "y": 0.008
+  },
+  {
+    "concept": "students",
+    "x": -0.008,
+    "y": -0.043
+  },
+  {
+    "concept": "the educational institution",
+    "x": 0.018,
+    "y": 0.006
+  },
+  {
     "concept": "teachers",
     "x": -0.017,
     "y": -0.014
   },
   {
-    "concept": "chatbots",
-    "x": 0.029,
-    "y": 0.01
+    "concept": "parents",
+    "x": 0.033,
+    "y": -0.008
   },
   {
-    "concept": "children",
-    "x": 0.014,
-    "y": 0.036
+    "concept": "support",
+    "x": 0.042,
+    "y": -0.02
   },
   {
     "concept": "lawsuits",
@@ -20,24 +35,34 @@
     "y": 0.017
   },
   {
+    "concept": "manipulation",
+    "x": -0.008,
+    "y": -0.046
+  },
+  {
     "concept": "the ability",
     "x": 0.012,
     "y": 0.009
   },
   {
-    "concept": "boundaries",
-    "x": -0.038,
-    "y": 0.011
+    "concept": "tutors",
+    "x": -0.042,
+    "y": 0.036
   },
   {
-    "concept": "ferpa",
-    "x": -0.029,
-    "y": 0.008
+    "concept": "appropriate guardrails",
+    "x": -0.002,
+    "y": 0.013
   },
   {
-    "concept": "legal",
-    "x": 0.019,
-    "y": 0.007
+    "concept": "student data",
+    "x": -0.004,
+    "y": 0.014
+  },
+  {
+    "concept": "education",
+    "x": -0.041,
+    "y": 0.006
   },
   {
     "concept": "schools",
@@ -50,29 +75,24 @@
     "y": -0.006
   },
   {
-    "concept": "unesco",
-    "x": -0.039,
-    "y": 0.02
-  },
-  {
     "concept": "the safety",
     "x": 0.004,
     "y": 0.007
   },
   {
-    "concept": "student data",
+    "concept": "self-harm",
     "x": -0.004,
-    "y": 0.014
+    "y": -0.001
   },
   {
-    "concept": "manipulation",
-    "x": -0.008,
-    "y": -0.046
+    "concept": "children",
+    "x": 0.014,
+    "y": 0.036
   },
   {
-    "concept": "the educational institution",
-    "x": 0.018,
-    "y": 0.006
+    "concept": "legal",
+    "x": 0.019,
+    "y": 0.007
   },
   {
     "concept": "tools",
@@ -80,24 +100,9 @@
     "y": -0.035
   },
   {
-    "concept": "support",
-    "x": 0.042,
-    "y": -0.02
-  },
-  {
-    "concept": "tutors",
-    "x": -0.042,
-    "y": 0.036
-  },
-  {
-    "concept": "parents",
-    "x": 0.033,
-    "y": -0.008
-  },
-  {
-    "concept": "appropriate guardrails",
-    "x": -0.002,
-    "y": 0.013
+    "concept": "chatbots",
+    "x": 0.029,
+    "y": 0.01
   },
   {
     "concept": "k-12",
@@ -110,18 +115,13 @@
     "y": -0.059
   },
   {
-    "concept": "students",
-    "x": -0.008,
-    "y": -0.043
+    "concept": "unesco",
+    "x": -0.039,
+    "y": 0.02
   },
   {
-    "concept": "education",
-    "x": -0.041,
-    "y": 0.006
-  },
-  {
-    "concept": "self-harm",
-    "x": -0.004,
-    "y": -0.001
+    "concept": "boundaries",
+    "x": -0.038,
+    "y": 0.011
   }
 ]

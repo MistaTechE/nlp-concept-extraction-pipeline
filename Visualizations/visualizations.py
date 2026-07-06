@@ -65,7 +65,7 @@ def heatmap_tfidf(input_path="output/tfidf_scores.json", output_path="output/vis
 
     plt.figure(figsize=(max(10, len(all_words) * 0.6), 4))
     sns.heatmap(matrix, xticklabels=all_words, yticklabels=[s.upper() for s in sections],
-                cmap="YlGnBu", annot=True, fmt=".2f", cbar=True)
+                cmap="YlOrRd", annot=True, fmt=".2f", cbar=True)
     plt.xticks(rotation=45, ha="right")
     plt.tight_layout()
     plt.savefig(output_path)

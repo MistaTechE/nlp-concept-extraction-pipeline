@@ -15,6 +15,7 @@ def visualizations():
     bar_chart_concepts()
     heatmap_tfidf()
     wordclouds_by_section()
+    wordclouds_by_section(input_path="output/tfidf_scores.json", output_path="output/visualizations_output/wordclouds_tfidf.png")
     network_graph_relationships()
     scatter_plot_clusters()
 

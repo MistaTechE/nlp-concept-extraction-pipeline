@@ -6,8 +6,10 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import networkx as nx
 from wordcloud import WordCloud
+from scipy.cluster.hierarchy import dendrogram, linkage
+from ML_Layer.kmeans_clustering import get_concept_vector
 
-def visualizations():
+def visualizations(model):
     """
     Runs all visualization functions, generating every static chart
     and saving each one to the output folder.
@@ -18,6 +20,41 @@ def visualizations():
     wordclouds_by_section(input_path="output/tfidf_scores.json", output_path="output/visualizations_output/wordclouds_tfidf.png")
     network_graph_relationships()
     scatter_plot_clusters()
+    dendrogram_concepts(model)
+
+def dendrogram_concepts(model, concepts_path="output/paper_mapper.json", output_path="output/visualizations_output/dendrogram.png"):
+    """
+    Input: trained Word2Vec model, path to paper_mapper.json (for concept list)
+    Output: saves a dendrogram to output_path
+    Shows hierarchical relationships between concepts - which ones are
+    most similar and merge together first, versus which stay separate
+    until much later (less related).
+    """
+    with open(concepts_path, "r") as f:
+        concepts_by_section = json.load(f)
+
+    all_concepts = set()
+    for section, concept_list in concepts_by_section.items():
+        for concept, freq in concept_list:
+            all_concepts.add(concept)
+
+    concept_list = []
+    vectors = []
+    for concept in all_concepts:
+        vec = get_concept_vector(model, concept)
+        if vec is not None:
+            concept_list.append(concept)
+            vectors.append(vec)
+
+    linked = linkage(vectors, method="average")
+
+    plt.figure(figsize=(10, 8))
+    dendrogram(linked, labels=concept_list, orientation="right")
+    plt.title("Concept Hierarchy (Word2Vec similarity)", fontsize=14, fontweight="bold")
+    plt.xlabel("Distance (lower = more similar)")
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight")
+    plt.close()
 
 def bar_chart_concepts(input_path="output/paper_mapper.json", output_path="output/visualizations_output/bar_chart.png"):
     """

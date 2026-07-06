@@ -23,7 +23,7 @@ def run_pipeline(pdf_path):
     save_results(concepts)
 
     # Step 5: find relationships between concepts
-    relationships = build_concept_relationships(cleaned_text, concepts)
+    relationships, model = build_concept_relationships(cleaned_text, concepts)
 
     # Step 6: save relationships results
     save_results(relationships, "output/concept_relationships.json")
@@ -40,11 +40,14 @@ def run_pipeline(pdf_path):
     # Step 10: save concept clusters
     save_results(clusters, "output/concept_clusters.json")
 
-    # Step 10: reduce concepts to 2D coordinates
+    # Step 11: reduce concepts to 2D coordinates
     coords_2d = reduce_concepts_to_2d(cleaned_text, concepts)
 
-    # Step 11: save concept coordinates
+    # Step 12: save concept coordinates
     save_results(coords_2d, "output/concept_coordinates.json")
+
+    # Step 13: create visualizations
+    visualizations(model)
 
     return concepts, relationships
 
@@ -55,6 +58,3 @@ if __name__ == "__main__":
         print(f"\n{section.upper()}:")
         for concept, freq in concepts:
             print(f"  {concept} ({freq})")
-
-    visualizations()
-

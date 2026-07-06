@@ -62,4 +62,4 @@ def build_concept_relationships(cleaned_text, concepts_by_section, top_n=10):
             })
 
     relationships.sort(key=lambda x: x["similarity"], reverse=True)
-    return relationships[:top_n]
+    return relationships[:top_n], model

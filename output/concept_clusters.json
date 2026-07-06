@@ -1,70 +1,6 @@
 [
   {
-    "concept": "ai use",
-    "cluster": 2
-  },
-  {
-    "concept": "students",
-    "cluster": 3
-  },
-  {
-    "concept": "the safety",
-    "cluster": 2
-  },
-  {
-    "concept": "appropriate guardrails",
-    "cluster": 2
-  },
-  {
-    "concept": "the educational institution",
-    "cluster": 2
-  },
-  {
-    "concept": "tutors",
-    "cluster": 1
-  },
-  {
-    "concept": "the ability",
-    "cluster": 2
-  },
-  {
-    "concept": "tools",
-    "cluster": 2
-  },
-  {
-    "concept": "lawsuits",
-    "cluster": 2
-  },
-  {
-    "concept": "children",
-    "cluster": 2
-  },
-  {
-    "concept": "self-harm",
-    "cluster": 2
-  },
-  {
-    "concept": "manipulation",
-    "cluster": 2
-  },
-  {
-    "concept": "schools",
-    "cluster": 2
-  },
-  {
-    "concept": "student data",
-    "cluster": 2
-  },
-  {
-    "concept": "parents",
-    "cluster": 2
-  },
-  {
-    "concept": "ethical",
-    "cluster": 0
-  },
-  {
-    "concept": "ferpa",
+    "concept": "teachers",
     "cluster": 2
   },
   {
@@ -72,7 +8,23 @@
     "cluster": 2
   },
   {
-    "concept": "unesco",
+    "concept": "children",
+    "cluster": 2
+  },
+  {
+    "concept": "lawsuits",
+    "cluster": 0
+  },
+  {
+    "concept": "the ability",
+    "cluster": 3
+  },
+  {
+    "concept": "boundaries",
+    "cluster": 1
+  },
+  {
+    "concept": "ferpa",
     "cluster": 1
   },
   {
@@ -80,23 +32,71 @@
     "cluster": 2
   },
   {
-    "concept": "k-12",
+    "concept": "schools",
+    "cluster": 0
+  },
+  {
+    "concept": "ai use",
     "cluster": 2
   },
   {
-    "concept": "teachers",
+    "concept": "unesco",
+    "cluster": 3
+  },
+  {
+    "concept": "the safety",
+    "cluster": 0
+  },
+  {
+    "concept": "student data",
     "cluster": 2
   },
   {
-    "concept": "education",
+    "concept": "manipulation",
+    "cluster": 0
+  },
+  {
+    "concept": "the educational institution",
+    "cluster": 2
+  },
+  {
+    "concept": "tools",
     "cluster": 0
   },
   {
     "concept": "support",
+    "cluster": 0
+  },
+  {
+    "concept": "tutors",
+    "cluster": 3
+  },
+  {
+    "concept": "parents",
     "cluster": 2
   },
   {
-    "concept": "boundaries",
+    "concept": "appropriate guardrails",
+    "cluster": 2
+  },
+  {
+    "concept": "k-12",
+    "cluster": 2
+  },
+  {
+    "concept": "ethical",
+    "cluster": 0
+  },
+  {
+    "concept": "students",
+    "cluster": 3
+  },
+  {
+    "concept": "education",
+    "cluster": 1
+  },
+  {
+    "concept": "self-harm",
     "cluster": 0
   }
 ]

@@ -24,10 +24,10 @@ def build_sunburst_figure(data):
         parents.append("Learning Technology")
         values.append(total)
 
-    for concept, freq in concepts:
-        labels.append(concept)
-        parents.append(section.upper())
-        values.append(freq)
+        for concept, freq in concepts:
+            labels.append(concept)
+            parents.append(section.upper())
+            values.append(freq)
 
     values[0] = sum(section_totals)
 

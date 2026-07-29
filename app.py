@@ -16,15 +16,20 @@ def build_sunburst_figure(data):
     parents = [""]
     values = [0]
 
+    section_totals = []
     for section, concepts in data.items():
+        total = sum(freq for concept, freq in concepts)
+        section_totals.append(total)
         labels.append(section.upper())
         parents.append("Learning Technology")
-        values.append(sum(freq for concept, freq in concepts))
+        values.append(total)
 
-        for concept, freq in concepts:
-            labels.append(concept)
-            parents.append(section.upper())
-            values.append(freq)
+    for concept, freq in concepts:
+        labels.append(concept)
+        parents.append(section.upper())
+        values.append(freq)
+
+    values[0] = sum(section_totals)
 
     fig = go.Figure(go.Sunburst(
         labels=labels,

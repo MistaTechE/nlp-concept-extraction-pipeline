@@ -105,6 +105,8 @@ def extract_concepts(section_text: str, top_n: int = 8) -> list:
 
     # Rank by frequency
     counts = Counter(candidates)
+    if top_n is None:
+        return counts.most_common()
     return counts.most_common(top_n)
 
 

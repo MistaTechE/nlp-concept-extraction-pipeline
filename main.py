@@ -3,7 +3,7 @@ from NLP.extraction import extract_pdf
 from NLP.text_cleaning import clean_text
 from NLP.concept_extraction import extract_all_concepts
 from NLP.save_results import save_results
-from NLP.references import process_references
+from NLP.references import process_references, process_references_by_keyword
 from ML_Layer.concept_relationships import build_concept_relationships
 from ML_Layer.tfidf import tfidf_scores
 from ML_Layer.kmeans_clustering import cluster_concepts
@@ -53,6 +53,10 @@ def run_pipeline(pdf_path):
     # Step 14: process reference papers
     reference_concepts = process_references(min_freq=3)
     save_results(reference_concepts, "output/reference_concepts.json")
+
+    # Step 15: process reference papers by keyword proximity
+    reference_by_keyword = process_references_by_keyword()
+    save_results(reference_by_keyword, "output/reference_by_keyword.json")
 
     return concepts, relationships
 

@@ -5,7 +5,6 @@ from dash import html, dcc
 import dash_bootstrap_components as dbc
 import plotly.graph_objects as go
 
-
 def load_concepts(path="output/paper_mapper.json"):
     with open(path, "r") as f:
         return json.load(f)

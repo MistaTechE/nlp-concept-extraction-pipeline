@@ -1,0 +1,188 @@
+{
+  "safety": [
+    [
+      "openai",
+      42
+    ],
+    [
+      "gpt-4o",
+      38
+    ],
+    [
+      "minors",
+      33
+    ],
+    [
+      "defendants",
+      33
+    ],
+    [
+      "altman",
+      32
+    ],
+    [
+      "adam",
+      32
+    ],
+    [
+      "chatgpt",
+      31
+    ],
+    [
+      "users",
+      26
+    ],
+    [
+      "the company",
+      20
+    ],
+    [
+      "schools",
+      15
+    ],
+    [
+      "the system",
+      13
+    ],
+    [
+      "plaintiffs",
+      13
+    ],
+    [
+      "self-harm",
+      12
+    ],
+    [
+      "california",
+      12
+    ],
+    [
+      "consumers",
+      12
+    ]
+  ],
+  "legal": [
+    [
+      "member states",
+      13
+    ],
+    [
+      "ai systems",
+      12
+    ],
+    [
+      "openai",
+      8
+    ],
+    [
+      "data",
+      8
+    ],
+    [
+      "principles",
+      7
+    ],
+    [
+      "compliance",
+      6
+    ],
+    [
+      "technologies",
+      5
+    ],
+    [
+      "ai technologies",
+      5
+    ],
+    [
+      "children",
+      4
+    ],
+    [
+      "this information",
+      4
+    ],
+    [
+      "advice",
+      4
+    ],
+    [
+      "an attorney",
+      4
+    ],
+    [
+      "your individual situation",
+      4
+    ],
+    [
+      "all states",
+      4
+    ],
+    [
+      "this advertisement",
+      4
+    ]
+  ],
+  "ethical": [
+    [
+      "member states",
+      56
+    ],
+    [
+      "ai systems",
+      39
+    ],
+    [
+      "this recommendation",
+      26
+    ],
+    [
+      "principles",
+      21
+    ],
+    [
+      "human rights",
+      21
+    ],
+    [
+      "systems",
+      20
+    ],
+    [
+      "harm",
+      20
+    ],
+    [
+      "ai technologies",
+      20
+    ],
+    [
+      "students",
+      15
+    ],
+    [
+      "data",
+      15
+    ],
+    [
+      "guidance",
+      13
+    ],
+    [
+      "users",
+      13
+    ],
+    [
+      "education",
+      12
+    ],
+    [
+      "risks",
+      12
+    ],
+    [
+      "technologies",
+      12
+    ]
+  ]
+}
